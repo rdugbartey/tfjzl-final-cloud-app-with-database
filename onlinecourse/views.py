@@ -9,6 +9,8 @@ from django.views import generic
 from django.contrib.auth import login, logout, authenticate
 import logging
 
+PASS_PERCENTAGE = 80
+
 # Get an instance of a logger
 logger = logging.getLogger(__name__)
 # Create your views here.
